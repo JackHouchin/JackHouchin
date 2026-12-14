@@ -1,2 +1,2 @@
 Co-founder of Snapflow
-\nIndie game developer and mechanical engineering student
+<br>Indie game developer and mechanical engineering student
